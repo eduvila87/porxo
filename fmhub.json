@@ -6,5 +6,6 @@
   "image": "docs/img/screen.png",
   "color": "#EE5C28",
   "cheat": "https://github.com/eduvila87/porxo/blob/main/docs/MANUAL.md",
-  "sounds": "licensed: VSCO 2 CE, Ganjo, Karoryfer and Virtuosity Drums (CC0), FluidR3 choirs by Frank Wen (MIT), CC0 and MIT"
+  "sounds": "licensed: VSCO 2 CE, Ganjo, Karoryfer and Virtuosity Drums (CC0), FluidR3 choirs by Frank Wen (MIT), CC0 and MIT",
+  "verify": "hub-fa8f7a3e"
 }
