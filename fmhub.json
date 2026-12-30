@@ -1,0 +1,10 @@
+{
+  "displayname": "PORXO",
+  "author": "Edu Vila",
+  "what": "Country and trashed Americana on a porch at night. Fifteen worn-out instruments, from busted guitar and pedal steel to a one-key choir, that play like a person from one finger. A band follows your chords, with verse, chorus and an ending, and a tape loops four layers. In Catalan and English.",
+  "kinds": ["groove"],
+  "image": "docs/img/screen.png",
+  "color": "#EE5C28",
+  "cheat": "https://github.com/eduvila87/porxo/blob/main/docs/MANUAL.md",
+  "sounds": "licensed: VSCO 2 CE, Ganjo, Karoryfer and Virtuosity Drums (CC0), FluidR3 choirs by Frank Wen (MIT), CC0 and MIT"
+}

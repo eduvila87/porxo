@@ -1,0 +1,6 @@
+app/build/
+build/
+tools/calib
+__pycache__/
+*.o
+app/web/words/

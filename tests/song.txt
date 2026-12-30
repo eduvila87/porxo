@@ -1,0 +1,54 @@
+wait 3000
+press FX
+turn PRESET 1
+turn PRESET -1
+release FX
+expect roda 1
+expect bpm 80
+wait 1500
+shot a8.png
+tap REC
+wait 1000
+shot b8.png
+wait 2500
+key 7 down 100
+wait 900
+key 7 up
+key 9 down 100
+wait 700
+key 9 up
+wait 1500
+shot c8.png
+wait 9000
+expect rec 0
+expect nl 1
+expect len 4
+shot d8.png
+press FX
+turn PRESET 4
+release FX
+expect nl 1
+tap SEQ
+wait 14000
+expect part 1
+expect nl 0
+shot e8.png
+tap SEQ
+wait 14000
+expect part 0
+tap SAVE
+wait 300
+tap PLAY
+wait 9000
+expect play 0
+wait 4500
+expect voices 0
+reboot
+wait 3200
+expect nl 1
+expect len 4
+press REC
+wait 1200
+release REC
+expect nl 0
+shot f8.png

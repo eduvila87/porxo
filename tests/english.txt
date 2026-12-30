@@ -1,0 +1,30 @@
+wait 3500
+shot h.png
+press EDIT
+wait 1400
+release EDIT
+expect en 1
+wait 2000
+press FX
+turn PRESET 4
+release FX
+tap PLAY
+wait 3000
+shot e1.png
+tap REC
+wait 500
+shot e2.png
+wait 14000
+tap SEQ
+wait 16000
+turn PRESET -2
+wait 500
+shot e3.png
+wait 30000
+tap EDIT
+wait 100
+shot e4.png
+tap SAVE
+reboot
+wait 3000
+expect en 1

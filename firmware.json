@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "porxo",
+  "name": "PORXO",
+  "author": "Edu Vila",
+  "license": "MPL-2.0",
+  "tagline": "country and trashed Americana",
+  "description": "Fifteen country and trashed Americana instruments: busted guitars, pedal steel, rough fiddle, banjos, one-key choirs, upright bass, combo organ. One finger plays like a person. A band follows your chords through verse, chorus and a proper ending, over twelve grooves, and a four-layer tape wears out as you stack it.",
+  "tags": ["synth", "groovebox", "chords", "arranger"],
+  "install": "https://github.com/eduvila87/porxo/releases",
+  "source": "https://github.com/eduvila87/porxo",
+  "screenshot": "docs/img/screen.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-audio-out", "velocity", "pressure", "screen-reader"]
+  },
+  "credits": "Built on fm1-base by Charles Vestal and felucca-bsp. Recordings: VSCO 2 CE, Ganjo, Karoryfer, Virtuosity Drums (CC0) and FluidR3 by Frank Wen (MIT)."
+}

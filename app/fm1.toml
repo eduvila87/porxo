@@ -1,0 +1,20 @@
+# PORXO: country i americana trash per a l'FM-1
+name = "PORXO"
+title = "PORXO"
+id_prefix = "FM-1_8787"
+usb_manufacturer = "porxo"
+usb_product = "PORXO FM-1"
+o2 = []
+app_end = 0xDC000              # ~690 KB de gravacions: la zona d'app gran
+font_full = ["L", "M"]
+licence = "MPL-2.0"
+author = "Edu Vila"
+tagline = "country and trashed Americana"
+description = "Fifteen country and trashed Americana instruments: busted guitars, pedal steel, rough fiddle, banjos, one-key choirs, upright bass, combo organ. One finger plays like a person. A band follows your chords through verse, chorus and a proper ending, over twelve grooves, and a four-layer tape wears out as you stack it."
+tags = ["synth", "groovebox", "chords", "arranger"]
+stack_check = true
+ir_pass = "pass.py"
+install = "https://github.com/eduvila87/porxo/releases"
+repo = "https://github.com/eduvila87/porxo"
+screenshot = "docs/img/screen.png"
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp. Recordings: VSCO 2 CE, Ganjo, Karoryfer, Virtuosity Drums (CC0) and FluidR3 by Frank Wen (MIT)."
